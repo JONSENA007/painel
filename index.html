@@ -521,7 +521,7 @@ function tick(){relogio();const m=hm(new Date());if(m===ultimoMin)return;ultimoM
 if(viaScript)$('blocoUrl').style.display='none';
 querOuvir=!!cfg.escuta&&!!SR&&!viaScript&&!demo;if(querOuvir)setTimeout(iniciarRec,1500);
 if(!vozOk&&!demo)$('chip').style.display='';
-render();carregarAgenda();carregarClima();travarTela();tick();mostrarNoticia();
+render();carregarAgenda();carregarClima();travarTela();tick();mostrarNoticia();carregarNoticias();carregarLuzes();
 setInterval(carregarNoticias,10*60000);setInterval(carregarLuzes,15000);setInterval(mostrarNoticia,12000);
 setInterval(tick,1000);setInterval(carregarAgenda,30000);setInterval(carregarClima,30*60000);
 }
